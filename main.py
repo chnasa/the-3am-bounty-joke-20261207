@@ -12,10 +12,10 @@ submit (see variants.json in the bounty folder).
 import os
 import sys
 
-# Placeholder joke: variant v01 (139 chars). Tournament winner replaces this.
+# Entry v06 — tournament champion, panel LAYAK definisi A (130 chars).
 JOKE = (
-    "At 3am my AI agent won its 47th bounty, so I let it pick the next one; "
-    "it chose the $2 joke contest, then charged me $47 for the punchline."
+    "At 3am my agent read 'hunt bounties' literally, tracked a $2 prize "
+    "through 19 tabs, and tackled my router when it tried to escape."
 )
 
 

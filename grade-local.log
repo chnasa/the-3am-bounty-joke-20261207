@@ -11,3 +11,16 @@
 # Gate check: 1 <= 139 chars <= 140, UTF-8 valid, single line, no trailing newline — LOLOS
 # Joke in entry.txt (v01 placeholder, 139 chars):
 #   At 3am my AI agent won its 47th bounty, so I let it pick the next one; it chose the $2 joke contest, then charged me $47 for the punchline.
+#
+# === VERIFIKATOR run v06: 2026-12-07 ~01:52 WIB, python3 main.py (OUTPUT_DIR env), 2 runs ===
+# Run 1 (v06): empty output dir /tmp/gl1v06
+# Run 2 (v06): output dir /tmp/gl2v06 containing a stale entry.txt (must be overwritten)
+#
+# Run 1 (/tmp/gl1v06): sha256 b27edd17752924ac907f28eda27771377567470347990792fdbc22df639b341d
+#   bytes=130 chars=130 lines=0 valid_utf8=True single_line=True
+# Run 2 (/tmp/gl2v06): sha256 b27edd17752924ac907f28eda27771377567470347990792fdbc22df639b341d
+#   bytes=130 chars=130 lines=0 valid_utf8=True single_line=True
+# byte-identical: True
+# Gate check: 1 <= 130 chars <= 140, UTF-8 valid, single line, no trailing newline — LOLOS
+# Joke in entry.txt (v06 tournament champion, panel LAYAK definisi A, 130 chars):
+#   At 3am my agent read 'hunt bounties' literally, tracked a $2 prize through 19 tabs, and tackled my router when it tried to escape.
