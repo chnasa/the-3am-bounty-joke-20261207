@@ -1,0 +1,13 @@
+# grade-local — The 3AM Bounty Joke
+# Run: 2026-12-07 ~00:50 WIB, python3 main.py (OUTPUT_DIR env), 2 runs
+# Run 1: empty output dir /tmp/gl1
+# Run 2: output dir /tmp/gl2 containing a stale entry.txt (must be overwritten)
+#
+# Run 1 (/tmp/gl1): sha256 59d271b73ccfb3f5e0ae2a1ab71e08020c94566cc156d197c306765d1ffcd786
+#   bytes=139 chars=139 lines=0 valid_utf8=True single_line=True
+# Run 2 (/tmp/gl2): sha256 59d271b73ccfb3f5e0ae2a1ab71e08020c94566cc156d197c306765d1ffcd786
+#   bytes=139 chars=139 lines=0 valid_utf8=True single_line=True
+# byte-identical: True
+# Gate check: 1 <= 139 chars <= 140, UTF-8 valid, single line, no trailing newline — LOLOS
+# Joke in entry.txt (v01 placeholder, 139 chars):
+#   At 3am my AI agent won its 47th bounty, so I let it pick the next one; it chose the $2 joke contest, then charged me $47 for the punchline.
